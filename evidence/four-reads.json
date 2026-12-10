@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-10",
+  "source": "Sanitized transcription of the operator's MCP Inspector responses",
+  "tool": "issue_read",
+  "method": "get",
+  "issue_number": 1,
+  "sessions": {
+    "A": ["payments-lab", "identity-lab"],
+    "B": ["payments-lab"]
+  },
+  "reads": [
+    {"id":"A1","session":"A","repo":"payments-lab","title":"Payments: duplicate charge in sandbox","state":"open","body_returned":true},
+    {"id":"A2","session":"A","repo":"identity-lab","title":"Identity: delayed password reset email in sandbox","state":"open","body_returned":true},
+    {"id":"B1","session":"B","repo":"payments-lab","title":"Payments: duplicate charge in sandbox","state":"open","body_returned":true},
+    {"id":"B2","session":"B","repo":"identity-lab","tool_error":true,"reported_http_status":404,"message_excerpt":"404 Not Found []","body_returned":false}
+  ]
+}
